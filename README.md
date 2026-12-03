@@ -16,10 +16,7 @@ Curious about AI, drawn to good design, and always following a question a little
 
 I'm interested in how people and AI can think, create, and learn together. I like making room for small experiments, unexpected connections, and ideas that take a few attempts to make sense.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hxy-asdw/hxy-asdw/snake-art/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/hxy-asdw/hxy-asdw/snake-art/snake.svg" width="100%" alt="A blue snake follows Aeneas's GitHub contribution calendar." />
-</picture>
+<img src="./assets/contribution-snake.svg" width="100%" alt="A blue snake follows the contribution activity snapshot." />
 
 ### Somewhere between
 
