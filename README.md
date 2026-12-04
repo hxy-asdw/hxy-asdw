@@ -16,7 +16,7 @@ Curious about AI, drawn to good design, and always following a question a little
 
 I'm interested in how people and AI can think, create, and learn together. I like making room for small experiments, unexpected connections, and ideas that take a few attempts to make sense.
 
-<img src="./assets/contribution-snake.svg" width="100%" alt="A blue snake follows the contribution activity snapshot." />
+<img src="./assets/contribution-snake.svg" width="100%" alt="A purple snake follows the contribution activity snapshot." />
 
 ### Somewhere between
 
